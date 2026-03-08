@@ -1,4 +1,4 @@
-# tojiyevozodek12-cpu
+# ozodbekCyber
 Cybersecurity student at School No.21 IT School | Ethical Hacking | Kali Linux
 # 👋 Hi, I'm Ozodbek Tojiyev
 
